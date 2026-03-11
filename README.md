@@ -111,8 +111,8 @@ profile = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ekechukwudi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekechukwudi&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Harry-Potter20&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harry-Potter20&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
@@ -127,6 +127,6 @@ Nigeria has **1 radiologist per ~50,000 people** (WHO recommends 1 per 10,000). 
 
 *"The best diagnostic tool is one that understands both the data and the disease."*
 
-![Visitors](https://visitor-badge.livelytics.me/badge?page_id=ekechukwudi.ekechukwudi)
+![Visitors](https://visitor-badge.livelytics.me/badge?page_id=Harry-Potter20.Harry-Potter20)
 
 </div>
